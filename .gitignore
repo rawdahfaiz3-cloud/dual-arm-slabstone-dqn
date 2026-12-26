@@ -1,10 +1,11 @@
+cat > .gitignore <<'EOF'
 # Python
 __pycache__/
 *.py[cod]
 *.egg-info/
 .venv/
 venv/
-env/
+.pytest_cache/
 
 # macOS
 .DS_Store
@@ -14,9 +15,19 @@ env/
 .idea/
 
 # Temporary files
-*.tmp
 *.log
+*.tmp
 .ipynb_checkpoints/
 
-# Large generated files
-*.bak
+# Model checkpoints: publish only the V3 checkpoint
+*.pt
+!results/sanity_v3/dqn_v3.pt
+
+# RoboDK station files
+*.rdk
+
+# Backup scripts
+*_backup_*.py
+*_before_fix_*.py
+*.backup_*.py
+EOF
