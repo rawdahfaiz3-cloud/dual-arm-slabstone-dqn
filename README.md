@@ -251,15 +251,3 @@ Current limitations include:
 7. The complete V3 training configuration was not fully recovered.
 
 Future work should investigate randomized failures, evaluate multiple training seeds, test more varied policy actions in RoboDK, strengthen synchronized dual-arm collision verification, improve contact-model fidelity, and eventually conduct hardware-in-the-loop or physical-robot experiments.
-
-## Citation
-
-If you use or build on this project, cite the repository using its published GitHub URL and release/version once available. Add the full bibliographic details of the project’s source paper and any external methods or software cited in the final report. Do not add unverified references.
-
-## Author and project context
-
-Developed as an **Industrial Robot Technology course project**. The work focuses on the intersection of reinforcement learning, force-guided manipulation, contact modelling, and dual-arm robotic simulation.
-
----
-
-**Before making this repository public:** review the source files and station assets for credentials, personal information, third-party files, and licence restrictions. Replace `<YOUR_REPOSITORY_URL>` after creating the GitHub repository, and verify the setup instructions on a clean environment.
