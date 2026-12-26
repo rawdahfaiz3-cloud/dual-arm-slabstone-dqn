@@ -19,7 +19,7 @@ venv/
 *.tmp
 .ipynb_checkpoints/
 
-# Model checkpoints: publish only the V3 checkpoint
+# Ignore model checkpoints except the final V3 model
 *.pt
 !results/sanity_v3/dqn_v3.pt
 
