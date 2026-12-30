@@ -1,3 +1,1 @@
-"""Dual-arm slabstone installation research simulation."""
-
-__version__ = "0.1.0"
+"""Contact physics and simulated force/torque sensing."""
