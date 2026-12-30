@@ -1,0 +1,25 @@
+=== PYTEST / CHECK ===
+L_Approach : reachable, no collision reported for this single-arm path
+R_Approach : reachable, no collision reported for this single-arm path
+L_Grasp : reachable, no collision reported for this single-arm path
+R_Grasp : reachable, no collision reported for this single-arm path
+L_Install : reachable, no collision reported for this single-arm path
+R_Install : reachable, no collision reported for this single-arm path
+All six single-arm preflight checks passed. Still inspect dual-arm mutual collisions in the live station.
+=== SANITY V3 TAIL LOG ===
+996,1.1203295413672925,17,1,0.04999999999999999,0.0029959690085995722
+997,1.1438125000000001,13,1,0.04999999999999999,0.0027935054475584854
+998,1.1438125000000001,13,1,0.04999999999999999,0.0023686522170184897
+999,1.1343125,14,1,0.04999999999999999,0.0024738336651353166
+1000,1.1438125000000001,13,1,0.04999999999999999,0.003001831440577427
+=== SANITY V3 EVAL HEAD ===
+case,success,steps,return
+nominal,1,13,1.1438125000000001
+nominal,1,13,1.1438125000000001
+nominal,1,13,1.1438125000000001
+nominal,1,13,1.1438125000000001
+nominal,1,13,1.1438125000000001
+nominal,1,13,1.1438125000000001
+nominal,1,13,1.1438125000000001
+nominal,1,13,1.1438125000000001
+nominal,1,13,1.1438125000000001
